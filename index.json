@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "name": "sdg-check",
+      "title": "SDG-Check",
+      "description": "Sagt dazu, um welche der 17 Nachhaltigkeitsziele es bei einem Event geht, und woran es das erkennt.",
+      "version": "0.1.0",
+      "reads": [
+        "title",
+        "description",
+        "type"
+      ],
+      "url": "https://raw.githubusercontent.com/federated-happenings/plugins/main/files/sdg-check-0.1.0.wasm",
+      "sha256": "60258bc9db78bdc0a55a1dbe1d982b8398e0bf427b2bcef482ff3eb3a7c1b121",
+      "source": "https://github.com/federated-happenings/plugin-sdg"
+    }
+  ]
+}
