@@ -40,6 +40,8 @@ for (const p of plugins) {
   }
   const reads = manifest.match(/^fields\s*=\s*\[(.*?)\]/ms)?.[1].match(/"[^"]+"/g)?.map((f) => f.slice(1, -1)) ?? [];
   if (reads.sort().join() !== [...(p.reads ?? [])].sort().join()) say(`reads differs from the manifest: ${reads}`);
+  const model = /^\[model\]/m.test(manifest);
+  if (model !== (p.model ?? false)) say(`model has to be ${model}`);
 }
 for (const f of readdirSync("files")) if (!used.has(`files/${f}`)) problems.push(`files/${f} is not listed`);
 for (const p of problems) console.error(p);
